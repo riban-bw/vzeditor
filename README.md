@@ -1,3 +1,6 @@
+# END OF LIFE NOTICE:
+This project is retired. Please use the [single webpage editor](https://github.com/riban-bw/vz-editor) that replaces it. 
+
 VZEditor
 =========
 
